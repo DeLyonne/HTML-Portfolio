@@ -19,3 +19,52 @@ footer {
   color: midnightblue;
 }
 
+.creative {
+  color: midnightblue;
+}
+
+.tile-image {
+  width: 300px;
+  float: left;
+  margin-right: 50px;
+  height: 200px;
+} 
+
+.card {
+  text-align: justify;
+  display: inline;
+  width: 45%;
+}
+
+.left {
+  float: left;
+}
+
+.right {
+  float: right;
+}
+
+@media (max-width: 680px) {
+  .logo {
+    width: 100px;
+  }
+
+  h1 {
+    font-size: 55px;
+    text-align: center;
+  }
+
+  .tile-image {
+    width: 100%;
+    margin-bottom: 15px;
+    display: inline;
+    object-fit: cover;
+  }
+
+  .card {
+    width: 100%;
+    margin-bottom: 25px;
+    text-align: justify;
+    display: block;
+  }
+}
