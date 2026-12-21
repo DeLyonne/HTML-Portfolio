@@ -17,20 +17,29 @@
         display: flex;
         justify-content: center;
         gap: 20px;
+        align-items: center;
+        height: 100vh;
       }
 
       .pricing-plan {
         background-color: lightgray;
         text-align: center;
-        flex-basis: 350px;
+        border-radius: 2%;
+        padding: 20px;
+        flex-shrink: 0;
+        height: 275px;
       }
 
       .pricing-plan > div {
         font-weight: bold;
       }
 
+      .plan-title {
+        font-size: 25px;
+      }
+
       .plan-price {
-        font-size: 2rem;
+        font-size: 3rem;
       }
 
       /* Hint: What can you do with a media query and flexbox? */
