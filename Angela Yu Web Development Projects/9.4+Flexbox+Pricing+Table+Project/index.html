@@ -13,22 +13,31 @@
         font-family: "Sono", sans-serif;
       }
 
+      .pricing-container {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        align-item: center;
+      }
+
+      .pricing-plan {
+        background-color: lightgray;
+        text-align: center;
+        flex-basis: 350px;
+      }
+
+      .pricing-plan > div {
+        font-weight: bold;
+      }
+
+      .plan-price {
+        font-size: 2rem;
+      }
+
       /* Hint: What can you do with a media query and flexbox? */
       @media (max-width: 1250px) {
-        .pricing-container {
-          display: flex;
-          flex-direction: column;
-          flex-basis: 50px;
-          align-items: center;
-          gap: 20px;
-        }
-
-        .pricing-plan {
-          background-color: darkgray;
-          width: 250px;
-          text-align: center;
-        }
       }
+
     </style>
   </head>
 
