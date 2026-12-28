@@ -15,20 +15,20 @@
 
       .pricing-container {
         display: flex;
-        flex-basis: 0px;
         justify-content: center;
-        gap: 20px;
+        gap: 30px;
         align-items: center;
         height: 100vh;
       }
 
+        /* Cambios: Mi codigo tenia el flex basis en el parent, cuando va en el Child. Tambien le falta grow y shrink que los quite. Debo cambiar los valores fijos de width y heigh. El width seria max width para que minimo sea el contenido y max donde quiero que quede */
       .pricing-plan {
         background-color: rgb(236, 234, 234);
         text-align: center;
         border-radius: 2%;
         padding: 25px;
-        flex-shrink: 0;
-        height: 275px;
+        flex: 1;
+        max-width: 400px;
       }
 
       .pricing-plan > div {
@@ -42,6 +42,7 @@
 
       .plan-price {
         font-size: 3rem;
+        margin-bottom: 10px;
       }
 
       .plan-features {
@@ -65,6 +66,9 @@
 
       /* Hint: What can you do with a media query and flexbox? */
       @media (max-width: 1250px) {
+          .pricing-container {
+          flex-direction: column;
+        }
       }
 
     </style>
